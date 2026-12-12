@@ -1,0 +1,86 @@
+/* colores */
+:root {
+    color-scheme: dark;
+    --fondo: #11171e;
+    --texto: #eef5fa;
+    --panel: #1b252f;
+    --acento: #8cd9df;
+    --borde: #637c8e;
+    --boton: #11232a;
+    --portada: #223846;
+    --decoracion: radial-gradient(ellipse at 70% 0, #1d3945, transparent 50rem);
+    --sombra: 0 .5rem 1.5rem #080d1355;
+    --radio: .7rem;
+    --fuente: system-ui, sans-serif;
+    --titulos: system-ui, sans-serif;
+}
+
+[hidden] { display: none !important; }
+
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    background: var(--fondo);
+    color: var(--texto);
+    font: 1rem/1.6 system-ui, sans-serif;
+}
+
+header, main, footer { width: min(90%, 65rem); margin: auto; }
+nav { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; padding: 1.25rem 0; }
+a { color: var(--acento); }
+.boton { display: inline-block; padding: .65rem 1rem; border-radius: .5rem; background: var(--acento); color: var(--boton); }
+
+.portada { padding: clamp(2rem, 10vw, 7rem) 0; }
+h1 {
+    max-width: 14ch;
+    margin: 0;
+    font: 700 clamp(2.7rem, 8vw, 6rem)/1.02 Georgia, serif;
+}
+section { padding: 1rem 0 2rem; }
+.actividades { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1rem; }
+article { padding: 1.2rem; border-radius: .75rem; background: var(--panel); }
+article h3 { margin-top: 0; }
+footer { border-top: 1px solid var(--borde); padding: 1rem 0 2rem; }
+
+body {
+    min-height: 100vh;
+    background-color: var(--fondo);
+    background-image: var(--decoracion);
+    color: var(--texto);
+    font-family: var(--fuente);
+}
+
+h1, h2, h3, .portada h1 { font-family: var(--titulos); }
+a { color: var(--acento); }
+
+.panel, .entrada, article {
+    background: var(--panel);
+    color: var(--texto);
+    border: 1px solid var(--borde);
+    border-radius: var(--radio);
+    box-shadow: var(--sombra);
+}
+
+.portada {
+    padding-inline: clamp(1rem, 4vw, 2.5rem);
+    background: var(--portada);
+    color: var(--texto);
+    border-radius: var(--radio);
+}
+
+input, select, textarea {
+    background-color: var(--panel);
+    color: var(--texto);
+    border-color: var(--borde);
+    border-radius: var(--radio);
+    accent-color: var(--acento);
+}
+
+button, .boton {
+    background-color: var(--acento);
+    color: var(--boton);
+    border-color: var(--acento);
+    border-radius: var(--radio);
+}
+
+:focus-visible { outline: 3px solid var(--acento); outline-offset: 3px; }
